@@ -12,7 +12,7 @@ in Open Collaboration : Focusing on the GitHub Open Source](http://www.jsebs.org
     - Mizruchi, M. S., Stearns, L. B., and Fleischer, A., “Getting a bonus : social networks, performance, and reward among commercial bankers,” Organization Science, Vol. 22, No. 1, pp. 42-59, 2011.
     - Sparrowe, R. T., Liden, R. C., Wayne, S. J., and Kraimer, M. L., “Social networks and the performance of individuals and groups,” Academy of management Journal, Vol. 44, No. 2, pp. 316-325, 2001.
     - Zhang, X. and Venkatesh, V., “Explaining employee job performance : the role of online and offline workplace communication networks,” Mis Quarterly, Vol. 37, No. 3, pp. 695-722, 2013.
-- Student's performance
+- Network affects student's performance
     - communication, friendship, group study network
     - [Cho, H., Gay, G., Davidson, B., and Ingraffea, A., “Social networks, communication styles, and learning performance in a CSCL community,” Computers and Education, Vol. 49, No. 2, pp. 309-329, 2007.](http://www.sciencedirect.com/science/article/pii/S0360131505001272)
         - both individual and structural factors (i.e., communication styles and a pre-existing friendship network) significantly affected the way the learners developed collaborative learning social networks
@@ -23,5 +23,7 @@ in Open Collaboration : Focusing on the GitHub Open Source](http://www.jsebs.org
         - "Real life" social network correlates to score from online education!
         - advising network variables are positively related to student performance both in the class and on the forum
         - Adversarial variables are negatively correlated with almost all students’ performance
+
+* [The effect of student attributes on success in programming](http://dl.acm.org/citation.cfm?id=377467)
 
 * [Performance and participation in open source software on GitHub](http://dl.acm.org/citation.cfm?id=2468382)
