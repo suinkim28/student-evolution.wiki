@@ -30,4 +30,17 @@ in Open Collaboration : Focusing on the GitHub Open Source](http://www.jsebs.org
     - no significant performance difference w.r.t. learning style (Kolb LSI test)
 
 * [A multi-national, multi-institutional study of assessment of programming skills of first-year CS students](http://dl.acm.org/citation.cfm?id=572181)
+
+* [Predicting students' final performance from participation in on-line discussion forums](http://www.sciencedirect.com/science/article/pii/S0360131513001607)
+University students' final marks are predicted staring from participation in forums.
+    - Different data mining approaches are proposed for improving prediction.
+    - An early prediction before the end of the course is more useful but less accuracy.
+    - Clustering plus association rules obtain accuracy and highly interpretable models.
+    - Higher accuracy is obtained when using only the messages related to the subject.
+
+* [Participation-based student final performance prediction model through interpretable Genetic Programming: Integrating learning analytics, educational data mining and theory](http://www.sciencedirect.com/science/article/pii/S0747563214004865)
+    - A theory-based method for a computational student performance prediction.
+    - A Genetic Programming model for grade prediction is described and tested.
+    - Model evaluation suggests high success rates for predicting student grades.
+
 * [Performance and participation in open source software on GitHub](http://dl.acm.org/citation.cfm?id=2468382)
