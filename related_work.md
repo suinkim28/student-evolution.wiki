@@ -20,5 +20,8 @@ in Open Collaboration : Focusing on the GitHub Open Source](http://www.jsebs.org
         - Ortiz, M. R., Hoyos, J. R. C., and López, M. G. R., “The social networks of academic performance in a  student context of poverty in Mexico,” Social networks, Vol. 26, No. 2, pp. 175-188, 2004.
         - Pil, F. K. and Leana, C., “Applying organizational research to public school reform : The effects of teacher human and social capital on student performance,” Academy of Management Journal, Vol. 52, No. 6, pp. 1101-1124, 2009.
         - Yang, H. L. and Tang, J. H., “Effects of social network on students’ performance : a web-based forum study in Taiwan,” Journal of Asynchronous Learning Networks, Vol. 7, No. 3, pp. 93-107, 2003.
+            - "Real life" social network correlates to score from online education!
+            - advising network variables are positively related to student performance both in the class and on the forum
+            - Adversarial variables are negatively correlated with almost all students’ performance
 
 * [Performance and participation in open source software on GitHub](http://dl.acm.org/citation.cfm?id=2468382)
