@@ -2,6 +2,9 @@
 in Open Collaboration : Focusing on the GitHub Open Source](http://www.jsebs.org/jsebs/index.php/jsebs/article/view/152)
     - Commit number ~ Individual performance
     - Network matters
+        - **betweenness centrality**
+        - degree centrality
+        - closeness centrality
     - Individual performance in organization
         - Cross, R. and Cummings, J. N., “Tie and
 network correlates of individual performance
