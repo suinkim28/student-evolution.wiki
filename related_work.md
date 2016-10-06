@@ -25,5 +25,7 @@ in Open Collaboration : Focusing on the GitHub Open Source](http://www.jsebs.org
         - Adversarial variables are negatively correlated with almost all students’ performance
 
 * [The effect of student attributes on success in programming](http://dl.acm.org/citation.cfm?id=377467)
-
+    - no significant performance difference for male and female students 
+    - with prior experience > without prior experience
+    - no significant performance difference w.r.t. learning style (Kolb LSI test)
 * [Performance and participation in open source software on GitHub](http://dl.acm.org/citation.cfm?id=2468382)
