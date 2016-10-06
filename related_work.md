@@ -6,59 +6,19 @@ in Open Collaboration : Focusing on the GitHub Open Source](http://www.jsebs.org
         - degree centrality
         - closeness centrality
     - Individual performance in organization
-        - Cross, R. and Cummings, J. N., “Tie and
-network correlates of individual performance
-in knowledge-intensive work,”
-Academy of Management Journal, Vol.
-47, No. 6, pp. 928-937, 2004.
-        - Gargiulo, M., Ertug, G., and Galunic, C.,
-“The two faces of control : Network closure and individual performance among
-knowledge workers,” Administrative Science
-Quarterly, Vol. 54, No. 2, pp. 299-
-333, 2009.
-        - Lee, J. and Kim, S., “Exploring the role
-of social networks in affective organizational
-commitment : Network centrality,
-strength of ties, and structural holes,”
-The American Review of Public Administration,
-Vol. 41, No. 2, pp. 205-223, 2011.
-        - Mizruchi, M. S., Stearns, L. B., and
-Fleischer, A., “Getting a bonus : social
-networks, performance, and reward among
-commercial bankers,” Organization Science,
-Vol. 22, No. 1, pp. 42-59, 2011.
-        - Sparrowe, R. T., Liden, R. C., Wayne, S.
-J., and Kraimer, M. L., “Social networks
-and the performance of individuals and
-groups,” Academy of management Journal,
-Vol. 44, No. 2, pp. 316-325, 2001.
-        - Zhang, X. and Venkatesh, V., “Explaining
-employee job performance : the role
-of online and offline workplace communication
-networks,” Mis Quarterly, Vol.
-37, No. 3, pp. 695-722, 2013.
+        - Cross, R. and Cummings, J. N., “Tie and network correlates of individual performance in knowledge-intensive work,” Academy of Management Journal, Vol. 47, No. 6, pp. 928-937, 2004.
+        - Gargiulo, M., Ertug, G., and Galunic, C., “The two faces of control : Network closure and individual performance among knowledge workers,” Administrative Science Quarterly, Vol. 54, No. 2, pp. 299-333, 2009.
+        - Lee, J. and Kim, S., “Exploring the role of social networks in affective organizational commitment :  etwork centrality, strength of ties, and structural holes,” The American Review of Public Administration, Vol. 41, No. 2, pp. 205-223, 2011.
+        - Mizruchi, M. S., Stearns, L. B., and Fleischer, A., “Getting a bonus : social networks, performance, and reward among commercial bankers,” Organization Science, Vol. 22, No. 1, pp. 42-59, 2011.
+        - Sparrowe, R. T., Liden, R. C., Wayne, S. J., and Kraimer, M. L., “Social networks and the performance of individuals and groups,” Academy of management Journal, Vol. 44, No. 2, pp. 316-325, 2001.
+        - Zhang, X. and Venkatesh, V., “Explaining employee job performance : the role of online and offline workplace communication networks,” Mis Quarterly, Vol. 37, No. 3, pp. 695-722, 2013.
     - Student's performance
         - communication, friendship, group study network
-        - Cho, H., Gay, G., Davidson, B., and
-Ingraffea, A., “Social networks, communication
-styles, and learning performance
-in a CSCL community,” Computers and
-Education, Vol. 49, No. 2, pp. 309-329,
-2007.
-        - Ortiz, M. R., Hoyos, J. R. C., and López,
-M. G. R., “The social networks of academic performance in a student context
-of poverty in Mexico,” Social networks,
-Vol. 26, No. 2, pp. 175-188, 2004.
-        - Pil, F. K. and Leana, C., “Applying organizational
-research to public school
-reform : The effects of teacher human
-and social capital on student performance,”
-Academy of Management Journal,
-Vol. 52, No. 6, pp. 1101-1124, 2009.
-        - Yang, H. L. and Tang, J. H., “Effects of
-social network on students’ performance
-: a web-based forum study in Taiwan,”
-Journal of Asynchronous Learning Networks,
-Vol. 7, No. 3, pp. 93-107, 2003.
+        - Cho, H., Gay, G., Davidson, B., and Ingraffea, A., “Social networks, communication styles, and learning performance in a CSCL community,” Computers and Education, Vol. 49, No. 2, pp. 309-329, 2007.
+            - both individual and structural factors (i.e., communication styles and a pre-existing friendship network) significantly affected the way the learners developed collaborative learning social networks
+            - central actors in the emergent collaborative social network tended to get higher final grades
+        - Ortiz, M. R., Hoyos, J. R. C., and López, M. G. R., “The social networks of academic performance in a  student context of poverty in Mexico,” Social networks, Vol. 26, No. 2, pp. 175-188, 2004.
+        - Pil, F. K. and Leana, C., “Applying organizational research to public school reform : The effects of teacher human and social capital on student performance,” Academy of Management Journal, Vol. 52, No. 6, pp. 1101-1124, 2009.
+        - Yang, H. L. and Tang, J. H., “Effects of social network on students’ performance : a web-based forum study in Taiwan,” Journal of Asynchronous Learning Networks, Vol. 7, No. 3, pp. 93-107, 2003.
 
 * [Performance and participation in open source software on GitHub](http://dl.acm.org/citation.cfm?id=2468382)
